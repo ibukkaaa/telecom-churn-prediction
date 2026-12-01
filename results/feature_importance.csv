@@ -1,0 +1,11 @@
+feature,importance
+CustServCalls,0.2006
+MonthlyCharge,0.1805
+ContractRenewal,0.1303
+DayMins,0.0915
+RoamMins,0.0468
+OverageFee,0.0453
+DataUsage,0.0425
+DataPlan,0.0084
+AccountWeeks,-0.0071
+DayCalls,-0.0078
